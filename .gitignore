@@ -1,0 +1,14 @@
+# Dependencies & build
+node_modules
+dist
+dist-ssr
+*.local
+
+# Environment & OS
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Impeccable machine-local config (runtime directories ignore themselves)
+.impeccable/config.local.json
